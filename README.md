@@ -1,4 +1,5 @@
 # AerLab
+<img width="908" height="618" alt="aerpng" src="https://github.com/user-attachments/assets/d9d4981a-fe05-4de8-a98e-f5a2d39212d5" />
 
 **Simulador de pneumática e eletropneumática**
 
